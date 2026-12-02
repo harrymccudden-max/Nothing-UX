@@ -1,0 +1,138 @@
+theme: ''
+styleConstants:
+  - ''
+controlStyles:
+  - target: Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid > Rectangle#BackgroundFill
+    styles:
+      - Fill=Transparent
+  - target: Rectangle#BackgroundStroke
+    styles:
+      - Visibility=Collapsed
+  - target: Taskbar.TaskListButtonPanel, Grid#IconPanel, Taskbar.TaskListLabeledButtonPanel
+    styles:
+      - Width=56
+      - Height=72
+      - HorizontalAlignment=Center
+      - VerticalAlignment=Center
+  - target: Grid#IconPanel@CommonStates > Border#BackgroundElement, Taskbar.TaskListLabeledButtonPanel@CommonStates > Border#BackgroundElement
+    styles:
+      - Background=#1A1D1C
+      - Background@InactivePointerOver=#2A2E2D
+      - Background@InactivePressed=#2A2E2D
+      - Background@ActiveNormal=#2A2E2D
+      - Background@ActivePointerOver=#34383A
+      - Background@ActivePressed=#34383A
+      - Width=56
+      - Height=56
+      - CornerRadius=28
+      - HorizontalAlignment=Center
+      - VerticalAlignment=Center
+  - target: Taskbar.TaskListButtonPanel@CommonStates > Grid > Border#BackgroundElement, Taskbar.TaskListButtonPanel@CommonStates > Border#BackgroundElement
+    styles:
+      - Background=#1A1D1C
+      - Background@InactivePointerOver=#2A2E2D
+      - Background@InactivePressed=#2A2E2D
+      - Background@ActiveNormal=#2A2E2D
+      - Background@ActivePointerOver=#34383A
+      - Background@ActivePressed=#34383A
+      - Width=56
+      - Height=56
+      - CornerRadius=28
+      - HorizontalAlignment=Center
+      - VerticalAlignment=Center
+  - target: Grid#IconPanel > Image#Icon, Taskbar.TaskListLabeledButtonPanel#IconPanel > Image#Icon
+    styles:
+      - Width=24
+      - Height=24
+      - HorizontalAlignment=Center
+      - VerticalAlignment=Center
+  - target: Grid#IconPanel@RunningIndicatorStates > Rectangle#RunningIndicator, Taskbar.TaskListLabeledButtonPanel@RunningIndicatorStates > Rectangle#RunningIndicator
+    styles:
+      - Fill=#EA3323
+      - Width=4
+      - Height=4
+      - RadiusX=2
+      - RadiusY=2
+  - target: Border#MultiWindowElement
+    styles:
+      - Visibility=Collapsed
+  - target: SearchUx.SearchUI.SearchButtonRootGrid#SearchBoxButtonRootPanel@CommonStates > Grid > Border#BackgroundElement, SearchUx.SearchUI.SearchButtonRootGrid#SearchBoxButtonRootPanel@CommonStates > Border#BackgroundElement
+    styles:
+      - Background=#1A1D1C
+      - Background@InactivePointerOver=#2A2E2D
+      - Background@InactivePressed=#2A2E2D
+      - Height=56
+      - CornerRadius=28
+      - VerticalAlignment=Center
+  - target: Border#SearchPillBackgroundElement
+    styles:
+      - Background=#1A1D1C
+      - BorderThickness=0
+      - CornerRadius=28
+  - target: Grid#DynamicSearchBoxGleamContainer
+    styles:
+      - Visibility=Collapsed
+  - target: TextBlock#SearchBoxTextBlock
+    styles:
+      - FontFamily=Ndot 57 Aligned
+      - FontSize=14
+      - Foreground=#FFFFFF
+  - target: SystemTray.ChevronIconView
+    styles:
+      - MinWidth=56
+  - target: SystemTray.ChevronIconView > Grid#ContainerGrid@ > Border#BackgroundBorder
+    styles:
+      - Background=#1A1D1C
+      - Background@PointerOver=#2A2E2D
+      - Background@Pressed=#2A2E2D
+      - Width=56
+      - Height=56
+      - CornerRadius=28
+      - HorizontalAlignment=Center
+      - VerticalAlignment=Center
+  - target: SystemTray.OmniButton#ControlCenterButton > Grid@CommonStates > Border#BackgroundBorder
+    styles:
+      - Background=#1A1D1C
+      - Background@PointerOver=#2A2E2D
+      - Background@Pressed=#2A2E2D
+      - Height=56
+      - VerticalAlignment=Center
+      - CornerRadius=28,0,0,28
+  - target: SystemTray.OmniButton#NotificationCenterButton > Grid@CommonStates > Border#BackgroundBorder
+    styles:
+      - Background=#1A1D1C
+      - Background@PointerOver=#2A2E2D
+      - Background@Pressed=#2A2E2D
+      - Height=56
+      - VerticalAlignment=Center
+      - CornerRadius=0,28,28,0
+  - target: SystemTray.OmniButton#NotificationCenterButton > Grid > ContentPresenter > ItemsPresenter > StackPanel > ContentPresenter > SystemTray.IconView#SystemTrayIcon > Grid > Grid > SystemTray.TextIconContent
+    styles:
+      - Visibility=Collapsed
+  - target: SystemTray.Stack#ShowDesktopStack
+    styles:
+      - Visibility=Collapsed
+  - target: TextBlock#TimeInnerTextBlock
+    styles:
+      - FontFamily=Ndot 57 Aligned
+      - FontSize=14
+      - Foreground=#FFFFFF
+  - target: TextBlock#DateInnerTextBlock
+    styles:
+      - FontFamily=Ndot 57 Aligned
+      - FontSize=11
+      - Foreground=#EA3323
+  - target: TextBlock#BatteryTextBlock
+    styles:
+      - FontFamily=Ndot 57 Aligned
+      - FontSize=13
+      - Foreground=#FFFFFF
+  - target: TextBlock#LabelControl
+    styles:
+      - FontFamily=Ndot 57 Aligned
+      - FontSize=13
+      - Foreground=#FFFFFF
+themeResourceVariables:
+  - ''
+clickThroughTaskbar: 1
+xamlDiagnosticsHandling: ''
