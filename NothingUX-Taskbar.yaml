@@ -10,10 +10,16 @@ controlStyles:
       - Visibility=Collapsed
   - target: Taskbar.TaskListButtonPanel, Grid#IconPanel, Taskbar.TaskListLabeledButtonPanel
     styles:
-      - Width=56
+      - Width=68
       - Height=72
       - HorizontalAlignment=Center
       - VerticalAlignment=Center
+  - target: Taskbar.TaskbarFrame > Grid#RootGrid
+    styles:
+      - RenderTransform:=<TranslateTransform Y="-14" />
+  - target: SystemTray.OmniButton#NotificationCenterButton
+    styles:
+      - Margin=-3,0,20,0
   - target: Grid#IconPanel@CommonStates > Border#BackgroundElement, Taskbar.TaskListLabeledButtonPanel@CommonStates > Border#BackgroundElement
     styles:
       - Background=#1A1D1C
@@ -80,6 +86,7 @@ controlStyles:
   - target: SystemTray.ChevronIconView
     styles:
       - MinWidth=56
+      - Margin=0,0,12,0
   - target: SystemTray.ChevronIconView > Grid#ContainerGrid@ > Border#BackgroundBorder
     styles:
       - Background=#1A1D1C
