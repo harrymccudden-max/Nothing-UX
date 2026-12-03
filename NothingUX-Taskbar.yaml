@@ -105,6 +105,7 @@ controlStyles:
       - Height=56
       - VerticalAlignment=Center
       - CornerRadius=28,0,0,28
+      - Margin=0,0,-6,0
   - target: SystemTray.OmniButton#NotificationCenterButton > Grid@CommonStates > Border#BackgroundBorder
     styles:
       - Background=#1A1D1C
@@ -113,6 +114,7 @@ controlStyles:
       - Height=56
       - VerticalAlignment=Center
       - CornerRadius=0,28,28,0
+      - Margin=-6,0,0,0
   - target: SystemTray.OmniButton#NotificationCenterButton > Grid > ContentPresenter > ItemsPresenter > StackPanel > ContentPresenter > SystemTray.IconView#SystemTrayIcon > Grid > Grid > SystemTray.TextIconContent
     styles:
       - Visibility=Collapsed
