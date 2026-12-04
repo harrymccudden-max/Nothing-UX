@@ -1,0 +1,79 @@
+name: Scan release assets with VirusTotal
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to scan (leave blank for the latest release)"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download and scan release assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}
+          RELEASE_TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if [[ -z "$VT_API_KEY" ]]; then
+            echo "Missing VT_API_KEY repository secret."
+            exit 1
+          fi
+
+          tag="$RELEASE_TAG"
+          if [[ -z "$tag" ]]; then
+            tag="$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq .tagName)"
+          fi
+
+          mkdir -p assets
+          gh release download "$tag" --repo "$GITHUB_REPOSITORY" --dir assets
+
+          shopt -s nullglob
+          files=(assets/*)
+          if (( ${#files[@]} == 0 )); then
+            echo "No assets found for release $tag."
+            exit 0
+          fi
+
+          for file in "${files[@]}"; do
+            echo "Submitting $(basename "$file") to VirusTotal..."
+            response="$(curl -fsS \
+              -H "x-apikey: $VT_API_KEY" \
+              -F "file=@${file}" \
+              https://www.virustotal.com/api/v3/files)"
+
+            analysis_id="$(jq -r '.data.id // empty' <<< "$response")"
+            if [[ -z "$analysis_id" ]]; then
+              echo "VirusTotal did not return an analysis ID."
+              exit 1
+            fi
+
+            status=""
+            for attempt in {1..20}; do
+              analysis="$(curl -fsS \
+                -H "x-apikey: $VT_API_KEY" \
+                "https://www.virustotal.com/api/v3/analyses/${analysis_id}")"
+              status="$(jq -r '.data.attributes.status' <<< "$analysis")"
+              [[ "$status" == "completed" ]] && break
+              sleep 15
+            done
+
+            echo "Analysis status: $status"
+            echo "Results: https://www.virustotal.com/gui/analysis/${analysis_id}"
+            if [[ "$status" == "completed" ]]; then
+              jq -r '.data.attributes.stats | to_entries[] | "  \( .key ): \( .value )"' <<< "$analysis"
+            else
+              echo "Analysis is still processing; check the results link later."
+            fi
+          done
