@@ -2,7 +2,7 @@
 
 # Nothing-UX
 
-**Making Windows feel different.**
+**Making Windows fun again.**
 A Nothing OS-inspired Rainmeter and Windhawk customization suite for Windows 11.
 
 [![Latest Release](https://img.shields.io/github/v/release/harrymccudden-max/Nothing-UX?include_prereleases&label=Latest%20Release)](https://github.com/harrymccudden-max/Nothing-UX/releases/latest)
