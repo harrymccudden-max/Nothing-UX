@@ -37,7 +37,7 @@ The complete Nothing-UX experience combines Rainmeter widgets with a Nothing OS-
 ### Widgets
 
 - **Memento Mori** — Enter your age and country of residence to calculate a private life-expectancy countdown. Your information stays on your PC.
-- **Quotes** — A collection of 34 quotes from notable thinkers and creators.
+- **Quotes** — A collection of 34 quotes from voices I like, it alternates between them every 15 seconds or you can choose one.
 - **Pomodoro** — Run 25-minute focus sessions followed by 5-minute rest periods.
 - **Weather** — Display local temperature and conditions with a matching glyph.
 - **Year Progress** — Track the percentage of the year completed and the current day.
@@ -45,6 +45,7 @@ The complete Nothing-UX experience combines Rainmeter widgets with a Nothing OS-
 - **Calendar** — Display the current calendar information.
 - **Clock** — Show a minimalist analogue clock.
 - **Uptime** — Track how long you have been using your PC today.
+**All widgets have an optional monochrome style**
 
 ### Windows 11 Taskbar
 
