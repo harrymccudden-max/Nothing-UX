@@ -49,6 +49,7 @@ The complete Nothing-UX experience combines Rainmeter widgets with a Nothing OS-
 ### Windows 11 Taskbar
 
 A clean, Nothing OS-inspired taskbar built with Windhawk and the **Windows 11 Taskbar Styler** mod.
+### Curious about performance? Nothing-UX uses about 7.9mb of RAM with all skins active.
 
 ## Requirements
 
