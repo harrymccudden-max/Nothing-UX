@@ -19,7 +19,7 @@ A Nothing OS-inspired Rainmeter and Windhawk customization suite for Windows 11.
 ## Preview
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f7c7b43-89cc-40ac-8b61-178adf3c4229" alt="Nothing-UX desktop preview" width="100%">
+  <img src="https://github.com/user-attachments/assets/c5fc2d5c-5536-479d-9a77-af88a38c2ddf" alt="Nothing-UX All-in-One desktop preview" width="100%">
 </p>
 
 ## What's Included
