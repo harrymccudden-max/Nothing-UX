@@ -2,7 +2,7 @@
 
 # Nothing-UX
 
-**Making Windows fun again.**  
+**Making Windows feel different.**
 A Nothing OS-inspired Rainmeter and Windhawk customization suite for Windows 11.
 
 [![Latest Release](https://img.shields.io/github/v/release/harrymccudden-max/Nothing-UX?include_prereleases&label=Latest%20Release)](https://github.com/harrymccudden-max/Nothing-UX/releases/latest)
@@ -14,7 +14,7 @@ A Nothing OS-inspired Rainmeter and Windhawk customization suite for Windows 11.
 </div>
 
 > [!NOTE]
-> Nothing-UX is a community customization project and is not affiliated with Nothing Technology Limited.
+> Nothing-UX is an independent community project and is not affiliated with Nothing Technology Limited.
 
 ## Preview
 
@@ -26,57 +26,64 @@ A Nothing OS-inspired Rainmeter and Windhawk customization suite for Windows 11.
 
 ### All-in-One Desktop Bundle
 
-The complete Nothing-UX experience: Rainmeter widgets plus the Nothing OS-inspired Windows 11 taskbar.
+The complete Nothing-UX experience combines Rainmeter widgets with a Nothing OS-inspired Windows 11 taskbar.
 
-| Package | Description | Download |
+| Package | Contents | Download |
 |---|---|---|
-| Widgets | Memento Mori, Quotes, and Pomodoro | [Widgets release](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/Widgets) |
-| Taskbar | Windhawk taskbar style and sizing | [Taskbar release](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/Taskbar) |
-| Complete bundle | Widgets and taskbar assets together | [All-in-One release](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/All-in-One) |
+| **All-in-One** | Complete widget pack and taskbar configuration | [Download](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/All-in-One) |
+| **Widgets** | Rainmeter widget pack and standalone skins | [Download](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/Widgets) |
+| **Taskbar** | Windhawk taskbar style and sizing configuration | [Download](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/Taskbar) |
 
-### Memento Mori
+### Widgets
 
-A private life-expectancy countdown for the country and age you enter. Your information remains local.
-
-### Quotes
-
-A curated collection of 34 quotes from Steve Jobs, Jensen Huang, David Goggins, and other notable figures.
-
-### Pomodoro Focus Timer
-
-Run a 25-minute focus session followed by a 5-minute rest period.
+- **Memento Mori** — Enter your age and country of residence to calculate a private life-expectancy countdown. Your information stays on your PC.
+- **Quotes** — A collection of 34 quotes from notable thinkers and creators.
+- **Pomodoro** — Run 25-minute focus sessions followed by 5-minute rest periods.
+- **Weather** — Display local temperature and conditions with a matching glyph.
+- **Year Progress** — Track the percentage of the year completed and the current day.
+- **Greeting** — Show the current time, date, and a greeting for the time of day.
+- **Calendar** — Display the current calendar information.
+- **Clock** — Show a minimalist analogue clock.
+- **Uptime** — Track how long you have been using your PC today.
 
 ### Windows 11 Taskbar
 
-A clean, Nothing OS-inspired taskbar built with Windhawk and **Windows 11 Taskbar Styler**.
+A clean, Nothing OS-inspired taskbar built with Windhawk and the **Windows 11 Taskbar Styler** mod.
+
+## Requirements
+
+- Windows 11
+- [Rainmeter](https://www.rainmeter.net/) for the widgets
+- [Windhawk](https://windhawk.net/) for the taskbar customization
+- **Windows 11 Taskbar Styler** and **Taskbar height and icon size** mods in Windhawk
 
 ## Installation
 
-### Option 1: Complete Bundle
+### All-in-One
 
 1. Download `NothingUX.rmskin` and `NothingUX-Taskbar.yaml` from the [All-in-One release](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/All-in-One).
-2. Install the widgets by double-clicking `NothingUX.rmskin`.
-3. Follow the [Taskbar setup](#taskbar-setup) steps below.
+2. Double-click `NothingUX.rmskin` to install the complete widget pack.
+3. Follow the [taskbar setup](#taskbar-setup) instructions below.
 
-### Option 2: Install Standalone Packages
+### Standalone Packages
 
 #### Rainmeter widgets
 
-1. Install [Rainmeter](https://www.rainmeter.net/) if you do not already have it.
+1. Install Rainmeter if it is not already installed.
 2. Download the [Widgets release](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/Widgets).
-3. Double-click `NothingUX.rmskin` to install the complete widget pack, or install one of the individual `.rmskin` packages:
+3. Double-click `NothingUX.rmskin` for the complete pack, or install an individual `.rmskin` package:
    - `Mementomori.rmskin`
    - `Quotes.rmskin`
    - `Pomodoro.rmskin`
 
 #### Taskbar setup
 
-1. Install [Windhawk](https://windhawk.net/).
+1. Install Windhawk.
 2. In Windhawk, install **Windows 11 Taskbar Styler**.
-3. Open the mod's textual mode.
+3. Open the mod in textual mode.
 4. Paste the contents of `NothingUX-Taskbar.yaml` and save.
 5. In Windhawk, install **Taskbar height and icon size**.
-6. Paste the following settings:
+6. Paste these settings:
 
 ```yaml
 TaskbarHeight: 90
@@ -86,14 +93,12 @@ IconSizeSmall: 16
 TaskbarButtonWidthSmall: 32
 ```
 
+## Security
+
+Release assets can be submitted for malware scanning by the VirusTotal GitHub workflow. VirusTotal results indicate whether third-party engines detected anything; they do not guarantee that software is safe.
+
 ## Releases
 
 - **[All-in-One](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/All-in-One)** — complete desktop bundle
 - **[Widgets](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/Widgets)** — Rainmeter widget pack and standalone skins
 - **[Taskbar](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/Taskbar)** — standalone Windhawk taskbar configuration
-
-## Security
-
-The taskbar configuration has been submitted for scanning on VirusTotal:
-
-[View VirusTotal analysis](https://www.virustotal.com/gui/file-analysis/Njk1Nzk1NTdhZWE4MmU1MzgwMjU3MmM0MmNjYjU1ODg6MTc5NjMzNTI4MA==)
