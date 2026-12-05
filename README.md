@@ -2,12 +2,11 @@
 
 # Nothing-UX
 
-**Making Windows fun again.**
+**Making Windows fun again.**  
 A Nothing OS-inspired Rainmeter and Windhawk customization suite for Windows 11.
 
 [![Latest Release](https://img.shields.io/github/v/release/harrymccudden-max/Nothing-UX?include_prereleases&label=Latest%20Release)](https://github.com/harrymccudden-max/Nothing-UX/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/harrymccudden-max/Nothing-UX/total?label=Downloads)](https://github.com/harrymccudden-max/Nothing-UX/releases)
-[![License](https://img.shields.io/badge/license-Unlicensed-lightgrey)](https://github.com/harrymccudden-max/Nothing-UX)
 
 [Download All-in-One](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/All-in-One) · [Download Widgets](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/Widgets) · [Download Taskbar](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/Taskbar)
 
@@ -19,7 +18,7 @@ A Nothing OS-inspired Rainmeter and Windhawk customization suite for Windows 11.
 ## Preview
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c5fc2d5c-5536-479d-9a77-af88a38c2ddf" alt="Nothing-UX All-in-One desktop preview" width="100%">
+  <img src="https://github.com/user-attachments/assets/db70c064-20d2-44a5-818b-008e781e5140" alt="Nothing-UX All-in-One desktop preview" width="100%">
 </p>
 
 ## What's Included
@@ -36,21 +35,22 @@ The complete Nothing-UX experience combines Rainmeter widgets with a Nothing OS-
 
 ### Widgets
 
-- **Memento Mori** — Enter your age and country of residence to calculate a private life-expectancy countdown. Your information stays on your PC.
-- **Quotes** — A collection of 34 quotes from voices I like, it alternates between them every 15 seconds or you can choose one.
+- **Memento Mori** — Enter your age and country of residence to calculate a private life-expectancy countdown. All calculations stay on your PC.
+- **Quotes** — Choose from 34 quotes that can alternate automatically.
 - **Pomodoro** — Run 25-minute focus sessions followed by 5-minute rest periods.
 - **Weather** — Display local temperature and conditions with a matching glyph.
 - **Year Progress** — Track the percentage of the year completed and the current day.
 - **Greeting** — Show the current time, date, and a greeting for the time of day.
-- **Calendar** — Display the current calendar information.
+- **Calendar** — Display a compact current calendar.
 - **Clock** — Show a minimalist analogue clock.
-- **Uptime** — Track how long you have been using your PC today.
-**All widgets have an optional monochrome style**
+- **Uptime** — Track how long the PC has been running today.
+- **Visualiser** — A Glyph-matrix-style music visualiser.
+
+All widgets have an optional monochrome style.
 
 ### Windows 11 Taskbar
 
 A clean, Nothing OS-inspired taskbar built with Windhawk and the **Windows 11 Taskbar Styler** mod.
-### Curious about performance? Nothing-UX uses about 7.9mb of RAM with all skins active.
 
 ## Requirements
 
@@ -74,9 +74,17 @@ A clean, Nothing OS-inspired taskbar built with Windhawk and the **Windows 11 Ta
 1. Install Rainmeter if it is not already installed.
 2. Download the [Widgets release](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/Widgets).
 3. Double-click `NothingUX.rmskin` for the complete pack, or install an individual `.rmskin` package:
-   - `Mementomori.rmskin`
-   - `Quotes.rmskin`
-   - `Pomodoro.rmskin`
+   - `NothingUX_MementoMori.rmskin`
+   - `NothingUX_Quotes.rmskin`
+   - `NothingUX_Pomodoro.rmskin`
+   - `NothingUX_Weather.rmskin`
+   - `NothingUX_YearProgress.rmskin`
+   - `NothingUX_Greeting.rmskin`
+   - `NothingUX_Calendar.rmskin`
+   - `NothingUX_Clock.rmskin`
+   - `NothingUX_Uptime.rmskin`
+   - `NothingUX_Visualiser.rmskin`
+   - `NothingUX_ThemeSwitch.rmskin`
 
 #### Taskbar setup
 
