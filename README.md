@@ -51,7 +51,7 @@ All widgets have an optional monochrome style.
 ### Windows 11 Taskbar
 
 A clean, Nothing OS-inspired taskbar built with Windhawk and the **Windows 11 Taskbar Styler** mod.
-
+### Curious about performance? Nothing-UX uses about 8mb of ram using all widgets except visualiser. Visualiser adds it up to around 19mb and introduces 1% CPU usage
 ## Requirements
 
 - Windows 11
