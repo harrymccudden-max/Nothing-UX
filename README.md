@@ -8,7 +8,7 @@ A Nothing OS-inspired Rainmeter and Windhawk customization suite for Windows 11.
 [![Latest Release](https://img.shields.io/github/v/release/harrymccudden-max/Nothing-UX?include_prereleases&label=Latest%20Release)](https://github.com/harrymccudden-max/Nothing-UX/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/harrymccudden-max/Nothing-UX/total?label=Downloads)](https://github.com/harrymccudden-max/Nothing-UX/releases)
 
-[Download All-in-One](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/All-in-One) · [Download Widgets](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/Widgets) · [Download Taskbar](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/Taskbar)
+[Download All-in-One](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/v2.0) · [Download Widgets](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/Widgets) · [Download Taskbar](https://github.com/harrymccudden-max/Nothing-UX/releases/tag/Taskbar)
 
 </div>
 
